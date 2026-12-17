@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover everyday styles at Thread & Wear. Order directly on WhatsApp.">
+<title>Thread & Wear — Everyday Clothing</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">T</span><span>THREAD <i>&</i> WEAR<small>EVERYDAY STYLE</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><button class="cart-button" id="cartOpen">Bag <span id="cartCount">0</span></button></nav>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">NEW SEASON · EVERYDAY ESSENTIALS</p><h1>Wear what<br><em>feels like you.</em></h1><p>Thoughtful everyday clothing, easy to wear and easy to love.</p><a class="dark-button" href="#shop">Explore collection <span>↗</span></a></div>
+ <div class="hero-image"><div class="hero-stamp">STYLE<br>YOUR<br>DAY</div></div>
+</section>
+<section class="shop-section" id="shop">
+ <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your everyday.</h2></div><p id="productTotal" class="muted"></p></div>
+ <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-category="All">All</button><button class="filter" data-category="Men">Men</button><button class="filter" data-category="Women">Women</button><button class="filter" data-category="Accessories">Accessories</button></div><input id="search" type="search" placeholder="Search products..." aria-label="Search products"></div>
+ <div id="products" class="product-grid"><p class="muted">Loading collection…</p></div>
+</section>
+<section class="about" id="about"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good clothes.<br><em>Good everyday energy.</em></h2><p>Pieces chosen for comfort, confidence and the moments that make up your day.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">T</span><span>THREAD <i>&</i> WEAR<small>EVERYDAY STYLE</small></span></a><p>© <span id="year"></span> Thread & Wear. Made for your everyday.</p></footer>
+<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><h2>Your bag</h2><button id="cartClose" class="icon-button" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button id="checkout" class="dark-button full">Order on WhatsApp ↗</button><small>You'll confirm your order directly with the store.</small></div></aside>
+<div class="modal-backdrop" id="modalBackdrop"><section class="product-modal" id="productModal"><button class="icon-button modal-close" id="modalClose">×</button><img id="modalImage" alt=""><div class="modal-info"><p class="eyebrow" id="modalCategory"></p><h2 id="modalName"></h2><strong id="modalPrice"></strong><p id="modalDescription"></p><label>Size<select id="modalSize"></select></label><label>Colour<select id="modalColor"></select></label><label>Quantity<input id="modalQty" type="number" min="1" value="1"></label><button id="addToBag" class="dark-button full">Add to bag</button></div></section></div>
+<script src="app.js"></script>
+</body></html>
