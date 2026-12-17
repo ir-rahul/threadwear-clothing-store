@@ -1,0 +1,46 @@
+[
+  {
+    "id": "p1",
+    "name": "Classic Linen Shirt",
+    "category": "Men",
+    "price": 899,
+    "description": "A breathable everyday shirt with a clean, relaxed fit.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Beige"],
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1596755094154-5e8f2c5f3b9d?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p2",
+    "name": "Everyday Cotton Kurti",
+    "category": "Women",
+    "price": 1099,
+    "description": "Soft cotton kurti for everyday comfort.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Blue", "Pink"],
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p3",
+    "name": "Minimal Oversized Tee",
+    "category": "Men",
+    "price": 599,
+    "description": "Relaxed-fit cotton tee with a minimal look.",
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Black", "Olive"],
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "p4",
+    "name": "Printed Summer Dress",
+    "category": "Women",
+    "price": 1499,
+    "description": "A lightweight dress for sunny days.",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Floral"],
+    "available": false,
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85"
+  }
+]
